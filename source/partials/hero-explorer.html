@@ -1,0 +1,21 @@
+<div class="nx-explorer" data-neural-explorer>
+  <div class="nx-volume">
+    <img class="nx-poster" src="/assets/neural-poster.webp" width="1000" height="690" alt="" decoding="async" fetchpriority="high">
+    <canvas class="nx-canvas" aria-hidden="true"></canvas>
+    <button type="button" class="nx-play" data-nx-play hidden aria-label="Pause visualization" title="Pause visualization">
+      <svg aria-hidden="true" viewBox="0 0 16 16"><g class="nx-pause-ico"><path d="M5 3.5v9m6-9v9"/></g><g class="nx-play-ico"><path d="M5 3.5 12 8l-7 4.5z"/></g></svg>
+    </button>
+  </div>
+  <div class="nx-selector">
+    <div class="nx-caption"><span>Transformation Journey</span><span class="nx-index" data-nx-index aria-hidden="true">01 / 05</span></div>
+    <div role="tablist" aria-label="Transformation stages" class="nx-stages">
+      <button role="tab" type="button" data-nx-stage id="nx-stage-assess" aria-selected="true" aria-controls="nx-insight">Assess</button>
+      <button role="tab" type="button" data-nx-stage id="nx-stage-build" aria-selected="false" aria-controls="nx-insight" tabindex="-1">Build</button>
+      <button role="tab" type="button" data-nx-stage id="nx-stage-enable" aria-selected="false" aria-controls="nx-insight" tabindex="-1">Enable</button>
+      <button role="tab" type="button" data-nx-stage id="nx-stage-impact" aria-selected="false" aria-controls="nx-insight" tabindex="-1">Drive Impact</button>
+      <button role="tab" type="button" data-nx-stage id="nx-stage-scale" aria-selected="false" aria-controls="nx-insight" tabindex="-1">Scale</button>
+    </div>
+    <p role="tabpanel" class="nx-insight" id="nx-insight" data-nx-panel aria-labelledby="nx-stage-assess">Identify the needs, data, and ownership behind a use case.</p>
+    <noscript><a class="nx-noscript-link" href="/ai-transformation/">Explore The Five Stages</a></noscript>
+  </div>
+</div>

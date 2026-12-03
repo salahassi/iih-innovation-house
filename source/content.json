@@ -1,0 +1,396 @@
+{
+  "pages": {
+    "home": [
+      {
+        "Eyebrow": "Empowering Innovation, Enriching Lives.",
+        "Headline": "AI Transformation — From Strategy To Measurable Impact",
+        "Body Copy": "Ideal Innovation House helps organizations choose where AI can make a difference, design the right solution, and put it to work.",
+        "Audience Line": "For government organizations and businesses planning, building, or adopting AI.",
+        "Primary Call To Action": "Discuss Your Project",
+        "Secondary Call To Action": "Explore AI Transformation"
+      },
+      {
+        "Headline": "Start Where You Are",
+        "Intro Copy": "Every engagement starts with your priority, not our product list.",
+        "Card 1 Title": "Don't Know Where To Start With AI?",
+        "Card 1 Copy": "Start with readiness and priorities.",
+        "Card 1 Link": "AI Strategy And Transformation",
+        "Card 2 Title": "Need AI Expertise For A Solution?",
+        "Card 2 Copy": "Shape the use case and delivery path.",
+        "Card 2 Link": "AI Solutions And Delivery",
+        "Card 3 Title": "Want AI Inside Your Systems?",
+        "Card 3 Copy": "Plan integration into your environment with IIH.",
+        "Card 3 Link": "AI Solutions And Delivery",
+        "Card 4 Title": "Looking for an AI Platform?",
+        "Card 4 Copy": "Match a platform to your need — Orbit HR for hiring, Qiyas AI for performance.",
+        "Card 4 Link": "Platforms"
+      },
+      {
+        "Headline": "Three Ways IIH Delivers AI Transformation",
+        "Card 1 Title": "AI Strategy And Transformation",
+        "Card 1 Copy": "Readiness, priorities, roadmaps, operating-model design, governance, and executive coaching when direction comes first.",
+        "Card 2 Title": "AI Solutions And Delivery",
+        "Card 2 Copy": "Custom AI systems, data platforms, intelligent automation, integration, adoption programs, and embedded AI experts inside your team and systems.",
+        "Card 3 Title": "AI Platforms And Products",
+        "Card 3 Copy": "Orbit HR supports recruiting teams. Qiyas AI connects operations, people, and performance.",
+        "Call To Action": "Explore Services"
+      },
+      {
+        "Headline": "Selected Engagements",
+        "Proof Item 1": "Saudi Ministry of Municipalities and Housing — IIH documented requirements with business owners and built a dashboard to track the ministry’s AI portfolio.",
+        "Proof Item 2": "Saudi Ministry of Culture — IIH assessed AI readiness, developed a strategy and roadmap, and supported evaluation of Microsoft 365 Copilot.",
+        "Call To Action": "Explore Our Work"
+      },
+      {
+        "Headline": "From Planning to Delivery",
+        "Body Copy": "Our strategy and engineering teams work together on requirements, solution design, integration, and adoption.",
+        "Pillar List": "Outcome-Led Transformation\nStrategy Through Execution\nHuman-Centered Capability Building\nScalable Products And Reusable IP\nSustainable, Disciplined Growth"
+      },
+      {
+        "Headline": "Start With Your Priority",
+        "Body Copy": "Tell us what you want to achieve, who will lead the work, and when you want to start.",
+        "Call To Action": "Discuss Your Project"
+      }
+    ],
+    "ai-transformation": [
+      {
+        "Eyebrow": "AI Transformation",
+        "Headline": "From Boardroom Agenda To Production Deployment",
+        "Body Copy": "Define a business priority, test whether AI is a good fit, and plan how the team will evaluate, operate, and improve the solution.",
+        "Call To Action": "Discuss Your Project"
+      },
+      {
+        "Headline": "C.O.R.E. — Five Pillars For AI Transformation",
+        "Pillar 1 Title": "AI Strategy",
+        "Pillar 1 Copy": "Align opportunities with business priorities, accountable owners, and decision rights.",
+        "Pillar 2 Title": "AI-Ready Data And Infrastructure",
+        "Pillar 2 Copy": "Assess data quality, access, integration, and hosting across enterprise systems and data sources.",
+        "Pillar 3 Title": "People And Culture",
+        "Pillar 3 Copy": "Engage business and technical teams, define ownership, and develop the skills needed for adoption.",
+        "Pillar 4 Title": "Governance And Responsible AI",
+        "Pillar 4 Copy": "Set decision rights, evaluation criteria, and human oversight for responsible AI use.",
+        "Pillar 5 Title": "Impact",
+        "Pillar 5 Copy": "Set baselines and measure business value, service quality, efficiency, and adoption."
+      },
+      {
+        "Headline": "The Transformation Journey",
+        "Journey Steps": "Assess\nBuild\nEnable\nDrive Impact\nScale"
+      },
+      {
+        "Headline": "How Delivery Stays Measurable",
+        "Body Copy": "The delivery team reviews the evidence at each stage and agrees with the business owner on what happens next.",
+        "Method Steps": "Identify\nDesign\nEngineer\nAssess\nLaunch"
+      },
+      {
+        "Headline": "How IIH Works",
+        "Pillar List": "Outcome-Led Transformation\nStrategy Through Execution\nHuman-Centered Capability Building\nScalable Products And Reusable IP\nSustainable, Disciplined Growth"
+      },
+      {
+        "Headline": "Discuss Your AI Priorities",
+        "Call To Action": "Discuss Your Project"
+      }
+    ],
+    "services": [
+      {
+        "Eyebrow": "Services",
+        "Headline": "AI Services Built Around Your Priority",
+        "Body Copy": "Every engagement starts with your priority, not our product list.",
+        "Call To Action": "Discuss Your Project"
+      },
+      {
+        "Headline": "AI Strategy And Transformation",
+        "Use This When": "Direction comes first — AI matters, but where to start, what to prioritize, and how to govern it are not yet clear.",
+        "Includes": "Readiness assessments\nRoadmaps\nOperating-model design\nGovernance frameworks\nExecutive coaching",
+        "Typical Buyer": "A senior leader who owns transformation, strategy, or a major business function.",
+        "Call To Action": "Discuss Your AI Strategy"
+      },
+      {
+        "Headline": "AI Solutions And Delivery",
+        "Use This When": "The need is clear and something must be built, integrated, and adopted inside your environment.",
+        "Includes": "Custom AI systems\nData platforms\nIntelligent automation\nIntegration\nAdoption programs\nEmbedded AI experts who work inside your team and systems",
+        "Typical Buyer": "A business or technology leader with a defined problem and the authority to act.",
+        "Call To Action": "Scope Your AI Solution"
+      },
+      {
+        "Headline": "AI Platforms And Products",
+        "Use This When": "Your team needs recruiting, operations, or performance-management capabilities that an existing IIH platform supports.",
+        "Includes": "Platforms licensed, subscribed, or deployed for the customer.",
+        "Typical Buyer": "The functional leader who owns the problem the product solves.",
+        "Call To Action": "Match A Platform To Your Need"
+      },
+      {
+        "Headline": "Every Engagement Starts With Your Priority",
+        "Body Copy": "Share the business problem and the outcome you want to measure.",
+        "Call To Action": "Discuss Your Project"
+      }
+    ],
+    "platforms": [
+      {
+        "Eyebrow": "Platforms",
+        "Headline": "Platforms for Hiring and Enterprise Performance",
+        "Body Copy": "Explore Orbit HR for recruiting and Qiyas AI for operations and performance management.",
+        "Call To Action": "Match A Platform To Your Need"
+      },
+      {
+        "Headline": "Orbit HR — AI Talent Acquisition",
+        "Body Copy": "Recruiting teams can publish openings, review evidence from résumés, run AI voice interviews, and track candidates through hiring.",
+        "Flow Steps": "Publish a Role\nMatch and Screen Candidates\nRun AI Interviews\nManage Offers",
+        "Audience Line": "For HR and talent leaders who own hiring volume, hiring quality, or time spent on manual screening.",
+        "Call To Action": "Discuss Orbit HR"
+      },
+      {
+        "Headline": "Qiyas AI — Operations and Performance",
+        "Body Copy": "Qiyas brings operating data, employee feedback, and strategic objectives into one platform.",
+        "Guidance Line": "Explore each module to see which part of your workflow it supports.",
+        "Call To Action": "Discuss Qiyas AI"
+      },
+      {
+        "Headline": "Qiyas Modules",
+        "Module 1 Title": "UNO",
+        "Module 1 Copy": "Operations, sales, procurement, inventory, and finance.",
+        "Module 2 Title": "HASSAD",
+        "Module 2 Copy": "Attendance, tasks, daily logs, and approvals.",
+        "Module 3 Title": "Pulse",
+        "Module 3 Copy": "Surveys, 360-degree feedback, and AI interviews.",
+        "Module 4 Title": "MAPE",
+        "Module 4 Copy": "Strategy, KPI, OKR, and performance reviews linked to execution."
+      },
+      {
+        "Headline": "Also In The IIH Portfolio",
+        "Portfolio Names": "Mujeeb\nAmeen\nOrbit Link"
+      },
+      {
+        "Headline": "Match The Platform To The Urgent Need",
+        "Body Copy": "Tell us what you want to achieve, who will lead the work, and when you want to start.",
+        "Call To Action": "Discuss Your Project"
+      }
+    ],
+    "sectors-and-proof": [
+      {
+        "Eyebrow": "Our Work",
+        "Headline": "AI Work Across Sectors",
+        "Body Copy": "Explore selected engagements in strategy, solution design, system integration, and skills development.",
+        "Call To Action": "Discuss Your Project"
+      },
+      {
+        "Headline": "Selected Clients And Engagements",
+        "Sector Line": "Government · Retail · Finance · Education · Healthcare · Technology · Enterprise",
+        "Logo Wall Names": "Ministry Of Municipalities And Housing\nMinistry Of Culture\nSaudi AZM\nASTRA\nMinistry Of Digital Economy And Entrepreneurship\nUniversity Of Technology Bahrain\nTikTok\nOMNiOPS\nTAQA\nThe Nine Training Center\nRUAD Consulting\nDigiSkills\nSocialTech\nRamaal Projects W.L.L.\nINOVAR\nQOAD\nArabian For Science And Technology\nVego Group\nByteDance\nNHC\nLive Assets\nJOPACC\nPG Studios\nGeneral Entertainment Authority\nDropp\nMiso Robotics\nWorld Retina\nBeyond Limits\nDevbolt\nSTELL\nRengage\nAgosIT\nHome Hub Pro\nCMIT Solutions\nGulf Future Business\nAstra Industries\nFX Supps\nPasado's Safe Haven\nCali Group\nSkillSpire\nAn-Najah National University\nGotham Culture\nModdakir\nGlory Nights"
+      },
+      {
+        "Headline": "Government And Public Sector",
+        "Proof Item 1": "Saudi Ministry of Municipalities and Housing — IIH documented requirements with business owners and built a dashboard to track the ministry’s AI portfolio.",
+        "Proof Item 2": "Saudi Ministry of Culture — IIH assessed AI readiness, developed a strategy and roadmap, and supported evaluation of Microsoft 365 Copilot.",
+        "Proof Item 3": "NHC — Analysis of proposed AI systems and documentation of the business requirements for implementation.",
+        "Proof Item 4": "Palestinian Ministry of Telecommunications and Digital Economy — Technical and strategic assessment of the Hukumati government services platform."
+      },
+      {
+        "Headline": "Finance And National Payments",
+        "Proof Item 1": "JoPACC — AI strategy for national payment systems in Jordan.",
+        "Proof Item 2": "Saudi AZM — Integration of Microsoft Dynamics ERP and OutSystems for financial operations."
+      },
+      {
+        "Headline": "Enterprise AI",
+        "Proof Item 1": "Snorkel AI — Development and evaluation of AI agents for multi-step enterprise workflows.",
+        "Proof Item 2": "Scale AI — Training data and evaluation for AI models."
+      },
+      {
+        "Headline": "Higher Education",
+        "Proof Item 1": "University of Technology Bahrain — Proposed academic and administrative use cases for AI.",
+        "Proof Item 2": "An-Najah National University — A portfolio of proposed AI use cases covering academic and administrative functions."
+      },
+      {
+        "Headline": "Healthcare And Services",
+        "Proof Item 1": "Community Living Toronto — Policy search, enterprise data warehousing, and reporting for executives and the project management office.",
+        "Proof Item 2": "Surrey Place — Work on operational workflows, customer relationship management, and electronic invoicing."
+      },
+      {
+        "Headline": "Capability Programs",
+        "Proof Item 1": "DigiSkills Jordan — IIH delivered technical training for IT graduates in AI, cybersecurity, and front-end and back-end web development.",
+        "Proof Item 2": "Direct Hub — IIH announced the freelancing platform with Jordan’s Ministry of Digital Economy and Entrepreneurship to help young people develop skills for online work.",
+        "Proof Item 1 URL": "https://www.iih.ai/DigiSkills/Registration"
+      },
+      {
+        "Headline": "Start With Your Priority",
+        "Body Copy": "Tell us what you want to achieve, who will lead the work, and when you want to start.",
+        "Call To Action": "Discuss Your Project"
+      }
+    ],
+    "partners": [
+      {
+        "Eyebrow": "Partners",
+        "Headline": "Partner With IIH Where AI Transformation Needs Delivery",
+        "Body Copy": "Build partnerships that accelerate innovation and unlock new market opportunities.",
+        "Call To Action": "Start A Partner Conversation"
+      },
+      {
+        "Headline": "Our Strategic Partners And Relationships",
+        "Body Copy": "Organizations in IIH’s technology, consulting, and regional delivery network.",
+        "Partner Logo Names": "Microsoft\nElm\nEY\nNHC Innovation\nKPMG\nNourNet\nNoventiq\nQuay Acceleration",
+        "Project Collaborations": "Scale AI\nSnorkel AI\nJordan’s Ministry of Digital Economy and Entrepreneurship\nSurrey Place"
+      },
+      {
+        "Headline": "Selected Collaborations",
+        "Use Case 1 Title": "Scale AI — AI Model Development",
+        "Use Case 1 Copy": "The work covered training data and model evaluation.",
+        "Use Case 2 Title": "Snorkel AI — Enterprise AI Agents",
+        "Use Case 2 Copy": "The collaboration focused on building and evaluating AI agents for workflows with multiple steps.",
+        "Use Case 3 Title": "Direct Hub — Digital Skills",
+        "Use Case 3 Copy": "IIH announced a freelancing platform with Jordan’s Ministry of Digital Economy and Entrepreneurship to train young people for online work.",
+        "Use Case 4 Title": "NourNet — Cooperation Agreement",
+        "Use Case 4 Copy": "IIH and NourNet signed an agreement to explore how AI and digital infrastructure could work together in Saudi Arabia.",
+        "Use Case 5 Title": "Surrey Place — Operational Systems",
+        "Use Case 5 Copy": "Work focused on operational workflows, customer relationship management, and electronic invoicing.",
+        "Use Case 6 Title": "QUAY Acceleration — North American Market Collaboration",
+        "Use Case 6 Copy": "The announced collaboration brings QUAY’s business network together with IIH’s AI strategy and engineering services."
+      },
+      {
+        "Headline": "Four Routes To Market",
+        "Route 1 Title": "Strategic Direct",
+        "Route 1 Copy": "IIH owns the account, the solution, and the delivery.",
+        "Route 2 Title": "Alliance Partners",
+        "Route 2 Copy": "The partner holds the relationship or prime contract. IIH owns AI solution design and specialist delivery.",
+        "Route 3 Title": "Systems Integrators",
+        "Route 3 Copy": "The program needs integration or regional delivery. IIH owns product and solution scope.",
+        "Route 4 Title": "Resellers And Referrals",
+        "Route 4 Copy": "A product-led need where the partner is closer to the buyer."
+      },
+      {
+        "Headline": "Bring The Opportunity. IIH Brings AI Design And Delivery.",
+        "Body Copy": "Start with the buyer need, the priority owner, and the timeline.",
+        "Call To Action": "Start A Partner Conversation"
+      }
+    ],
+    "about": [
+      {
+        "Eyebrow": "About IIH",
+        "Headline": "Empowering Innovation, Enriching Lives",
+        "Body Copy": "Ideal Innovation House (IIH.ai) delivers AI transformation — from strategy to measurable impact. We orchestrate strategic insight, applied AI expertise, and engineering excellence to transform how organizations operate, innovate, and create value — turning AI ambition into sustained competitive advantage while enriching the lives of the people who power and benefit from it."
+      },
+      {
+        "Headline": "Vision",
+        "Body Copy": "A world where responsible AI unleashes human potential, elevates how organizations lead, operate, and compete, and enriches every life it touches — delivering measurable, lasting positive impact that endures across generations."
+      },
+      {
+        "Headline": "Mission",
+        "Body Copy": "To turn AI ambition into measurable impact — orchestrating strategy, engineering, and human insight to deliver intelligent solutions, institutionalize organizational capabilities, and fundamentally elevate how they compete and grow."
+      },
+      {
+        "Headline": "Why IIH",
+        "Body Copy": "Strategy through execution in one continuum — outcome-led transformation, human-centered capability building, scalable products and reusable IP, and sustainable, disciplined growth.",
+        "Pillar List": "Outcome-Led Transformation\nStrategy Through Execution\nHuman-Centered Capability Building\nScalable Products And Reusable IP\nSustainable, Disciplined Growth"
+      },
+      {
+        "Headline": "Seattle-Founded. Regionally Present.",
+        "Body Copy": "Seattle-founded, with offices in Amman, Riyadh, Muscat, and Doha.",
+        "Hub Descriptors": "Amman — Jordan\nSeattle — United States\nRiyadh — Saudi Arabia\nMuscat — Oman\nDoha — Qatar"
+      },
+      {
+        "Headline": "Leadership",
+        "Leader 1 Name": "Professor Mohammad Sharaf",
+        "Leader 1 Title": "Chairman",
+        "Leader 1 Credential": "PhD In Artificial Intelligence",
+        "Leader 1 Descriptor": "AI Technology Leader — Driving Innovation And Integration",
+        "Leader 1 Bio": "Executive advisor in AI, innovation, and technology with 22+ years of public and private sector experience.\nHeld Chairman, CEO, and CTO roles at global technology companies.\nServed as Senior AI Advisor to Saudi Arabia's Minister of Municipalities and Housing.\nAcademic leadership includes University Vice President for AI and Innovation and Board of Trustees member at the University of Bahrain.\nPhD in AI from the University of L'Aquila, with 19 years of academic and research experience.\nAuthored 57+ books, peer-reviewed papers, and international conference contributions.",
+        "Leader 2 Name": "Mohammad Kaddoura",
+        "Leader 2 Title": "CEO",
+        "Leader 2 Credential": "MBA; BS, Industrial And Systems Engineering",
+        "Leader 2 Descriptor": "Thought Leader In Business Strategy And Digital Transformation",
+        "Leader 2 Bio": "27+ years of global leadership in business strategy, technology innovation, and digital transformation.\nFormer Microsoft global business executive; led the landmark transformation from physical to digital software distribution.\nDrove technology commercialization, worldwide market expansion, and go-to-market for software, hardware, wearables, and digital currency.\nEngineering and technology leadership roles at Starbucks and T-Mobile.\nExecutive advisor on growth strategy and digital and AI transformation.\nSerial entrepreneur: Founder and CEO of Figs Creative Lab and Co-Founder and COO of HomeHub Pro."
+      },
+      {
+        "Headline": "Delivery Capability",
+        "Body Copy": "An in-house team of senior AI experts, data scientists, solution architects, engineering leaders, and business analysts, coordinated across regional hubs in Jordan, Saudi Arabia, Oman, and Qatar, with founding presence and roots in the USA."
+      },
+      {
+        "Headline": "Start With Your Priority",
+        "Body Copy": "Tell us what you want to achieve, who will lead the work, and when you want to start.",
+        "Call To Action": "Discuss Your Project"
+      }
+    ],
+    "iih-in-the-news": [
+      {
+        "Eyebrow": "IIH In The News",
+        "Headline": "IIH In The News",
+        "Body Copy": "Announcements, events, and perspectives from IIH and its leadership.",
+        "Call To Action": "Follow IIH On LinkedIn"
+      },
+      {
+        "Headline": "Selected LinkedIn Updates",
+        "Body Copy": "Read the original announcements and perspectives from IIH and its chairman.",
+        "Feed Source": "linkedin.com/company/iih-ai",
+        "Selected Item 1": "AI Readiness, Leadership, And Responsible AI — AI readiness as an organizational assessment across data, technology, people, processes, and governance. Media: graphics/images. Link: https://www.linkedin.com/posts/iih-ai_aireadiness-aileadership-responsibleai-activity-7531236615218958336-wIES",
+        "Selected Item 2": "Strategic Collaboration With QUAY Acceleration — IIH and QUAY announced a collaboration connecting QUAY’s North American business network with IIH’s AI strategy and engineering services. Link: https://www.linkedin.com/posts/iih-ai_idealinnovationhouse-iihai-quayacceleration-activity-7530292152505933824-SHbo",
+        "Selected Item 3": "Cooperation Agreement With NourNet — IIH and NourNet signed a cooperation agreement focused on AI and digital infrastructure in Saudi Arabia. Link: https://www.linkedin.com/posts/activity-7528325089990242305-GtyH",
+        "Selected Item 4": "Meeting With the President of Prince Sultan University — IIH’s chairman met the university president to explore how AI could support strategic planning and institutional performance. Link: https://www.linkedin.com/posts/activity-7522523131413016576-8hTL",
+        "Selected Item 5": "UNCTAD World Investment Forum 2026 — CEO Mohammad Kaddoura led IIH’s team at the forum in Doha, where participants discussed investment and digital transformation. Link: https://www.linkedin.com/posts/iih-ai_our-team-led-by-ceo-mohammad-kaddoura-participated-activity-7522080399070740481-nntd",
+        "Call To Action": "View IIH On LinkedIn"
+      },
+      {
+        "Headline": "Events And Participation",
+        "Body Copy": "Meetings, agreements, and events involving the IIH team.",
+        "Event Item 1": "UNCTAD World Investment Forum 2026 — Doha, Qatar. IIH team led by CEO Mohammad Kaddoura. Media: photo.",
+        "Event Item 2": "Prince Sultan University — IIH’s chairman met President Ahmed bin Saleh Al-Yamani to discuss possible cooperation on AI for strategic planning and institutional performance.",
+        "Event Item 3": "NourNet Cooperation Agreement — IIH and NourNet signed an agreement to explore work combining AI and digital infrastructure.",
+        "Card Fields": "Event Name\nDate\nLocation\nPhoto Or Video\nShort Caption"
+      },
+      {
+        "Headline": "News And Mentions",
+        "Body Copy": "Announcements, partnerships, launches, and media mentions from IIH.",
+        "News Item 1": "Strategic Collaboration With QUAY Acceleration — IIH and QUAY announced a collaboration connecting QUAY’s North American business network with IIH’s AI strategy and engineering services.",
+        "News Item 2": "Cooperation Agreement With NourNet — IIH and NourNet signed a cooperation agreement focused on AI and digital infrastructure in Saudi Arabia.",
+        "News Item 3": "AI Readiness, Leadership, And Responsible AI — Readiness across data, technology, people, processes, and governance, with responsible human-centered implementation.",
+        "Card Fields": "Headline\nDate\nSource\nShort Summary\nRead More Link"
+      },
+      {
+        "Headline": "Photo Gallery",
+        "Body Copy": "Photographs and graphics from the featured announcements.",
+        "Media Availability": "Selected LinkedIn items include photos and graphics. No video was apparent in the selected LinkedIn posts; add video only when IIH supplies or approves it."
+      },
+      {
+        "Headline": "Follow The Work As It Happens",
+        "Body Copy": "Follow IIH on LinkedIn for announcements, events, and AI transformation updates.",
+        "Primary Call To Action": "Follow IIH On LinkedIn",
+        "Secondary Call To Action": "Discuss Your Project"
+      }
+    ],
+    "contact": [
+      {
+        "Eyebrow": "Contact",
+        "Headline": "Start With Your Priority",
+        "Body Copy": "Tell us what you want to achieve, who will lead the work, and when you want to start."
+      },
+      {
+        "Headline": "Contact IIH",
+        "Email": "mohammad.kaddoura@iih.ai",
+        "Footprint": "Seattle-founded, with offices in Amman, Riyadh, Muscat, and Doha.",
+        "Existing Contact Line": "Use the current Amman phone and WhatsApp line from iih.ai."
+      },
+      {
+        "Headline": "Offices",
+        "Office List": "Amman — Jordan\nSeattle — United States\nRiyadh — Saudi Arabia\nMuscat — Oman\nDoha — Qatar"
+      },
+      {
+        "Headline": "Tell Us What Success Looks Like",
+        "Form Fields": "Business Need Or Challenge\nPriority Owner\nBudget Allocated? — Yes / Not Yet\nPurchasing Horizon\nHow Success Will Be Measured",
+        "Submit Button": "Review My Inquiry"
+      },
+      {
+        "Headline": "AI Transformation — From Strategy To Measurable Impact",
+        "Body Copy": "Empowering Innovation, Enriching Lives."
+      }
+    ]
+  },
+  "header": {
+    "Logo": "Ideal Innovation House",
+    "Navigation": "Home\nAI Transformation\nServices\nPlatforms\nSectors And Proof\nPartners\nAbout\nIIH In The News\nContact",
+    "Primary Call To Action": "Book A Qualification Call"
+  },
+  "footer": {
+    "Brand Promise": "Empowering Innovation, Enriching Lives.",
+    "Short Positioning Line": "Ideal Innovation House delivers AI transformation — from strategy to measurable impact.",
+    "Footprint": "Seattle-founded, with offices in Amman, Riyadh, Muscat, and Doha.",
+    "Email": "mohammad.kaddoura@iih.ai",
+    "Footer Navigation": "Home\nAI Transformation\nServices\nPlatforms\nSectors And Proof\nPartners\nAbout\nIIH In The News\nContact"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "brand": {
+    "IIH White": "/assets/brand/iih-white.webp",
+    "IIH Color": "/assets/brand/iih-color.webp"
+  },
+  "partners": {
+    "Noventiq": "/assets/partners/noventiq.webp",
+    "EY": "/assets/partners/ey.webp",
+    "Microsoft": "/assets/partners/microsoft.webp",
+    "NHC Innovation": "/assets/partners/nhc-innovation.webp",
+    "NourNet": "/assets/partners/nournet.webp",
+    "KPMG": "/assets/partners/kpmg.webp",
+    "Elm": "/assets/partners/elm.webp",
+    "Quay Acceleration": "/assets/partners/quay-acceleration.webp"
+  },
+  "clients": {
+    "TAQA": "/assets/clients/taqa.webp",
+    "ByteDance": "/assets/clients/bytedance.webp",
+    "Cali Group": "/assets/clients/cali-group.webp",
+    "CMIT Solutions": "/assets/clients/cmit-solutions.webp",
+    "Devbolt": "/assets/clients/devbolt.webp",
+    "DigiSkills": "/assets/clients/digiskills.webp",
+    "Dropp": "/assets/clients/dropp.webp",
+    "FX Supps": "/assets/clients/fx-supps.webp",
+    "General Entertainment Authority": "/assets/clients/general-entertainment-authority.webp",
+    "Gulf Future Business": "/assets/clients/gulf-future-business.webp",
+    "Glory Nights": "/assets/clients/glory-nights.webp",
+    "The Nine Training Center": "/assets/clients/the-nine-training-center.webp",
+    "Gotham Culture": "/assets/clients/gotham-culture.webp",
+    "Home Hub Pro": "/assets/clients/home-hub-pro.webp",
+    "INOVAR": "/assets/clients/inovar.webp",
+    "JOPACC": "/assets/clients/jopacc.webp",
+    "Live Assets": "/assets/clients/live-assets.webp",
+    "Unconfirmed Mark": "/assets/clients/client-mark-unconfirmed.webp",
+    "Ministry Of Culture": "/assets/clients/ministry-of-culture.webp",
+    "Ministry Of Digital Economy And Entrepreneurship": "/assets/clients/ministry-of-digital-economy-and-entrepreneurship.webp",
+    "Ministry Of Municipalities And Housing": "/assets/clients/ministry-of-municipalities-and-housing.webp",
+    "Moddakir": "/assets/clients/moddakir.webp",
+    "TikTok": "/assets/clients/tiktok.webp",
+    "OMNiOPS": "/assets/clients/omniops.webp",
+    "Pasado's Safe Haven": "/assets/clients/pasado-s-safe-haven.webp",
+    "PG Studios": "/assets/clients/pg-studios.webp",
+    "Ramaal Projects W.L.L.": "/assets/clients/ramaal-projects-w-l-l.webp",
+    "Rengage": "/assets/clients/rengage.webp",
+    "RUAD Consulting": "/assets/clients/ruad-consulting.webp",
+    "SkillSpire": "/assets/clients/skillspire.webp",
+    "SocialTech": "/assets/clients/socialtech.webp",
+    "STELL": "/assets/clients/stell.webp",
+    "QOAD": "/assets/clients/qoad.webp",
+    "University Of Technology Bahrain": "/assets/clients/university-of-technology-bahrain.webp",
+    "Saudi AZM": "/assets/clients/saudi-azm.webp",
+    "Miso Robotics": "/assets/clients/miso-robotics.webp",
+    "Astra Industries": "/assets/clients/astra-industries.webp",
+    "ASTRA": "/assets/clients/astra.webp",
+    "NHC": "/assets/clients/nhc.webp",
+    "Vego Group": "/assets/clients/vego-group.webp",
+    "AgosIT": "/assets/clients/agosit.webp",
+    "An-Najah National University": "/assets/clients/an-najah-national-university.webp",
+    "Arabian For Science And Technology": "/assets/clients/arabian-for-science-and-technology.webp",
+    "Beyond Limits": "/assets/clients/beyond-limits.webp",
+    "World Retina": "/assets/clients/world-retina.webp"
+  },
+  "products": {
+    "Qiyas AI": "/assets/products/qiyas-ai.webp",
+    "Orbit HR": "/assets/products/orbit-hr.webp",
+    "UNO": "/assets/products/uno.webp",
+    "HASSAD": "/assets/products/hassad.webp",
+    "Pulse": "/assets/products/pulse.webp",
+    "MAPE": "/assets/products/mape.webp",
+    "Orbit HR Platform": "/assets/products/orbit-hr-platform.webp",
+    "Orbit HR Hiring Flow": "/assets/products/orbit-hr-hiring-flow.webp"
+  },
+  "leaders": {
+    "Professor Mohammad Sharaf": "/assets/leadership/professor-mohammad-sharaf.webp",
+    "Mohammad Kaddoura": "/assets/leadership/mohammad-kaddoura.webp"
+  },
+  "news": {
+    "1": "/assets/news/readiness.webp",
+    "2": "/assets/news/quay.webp",
+    "3": "/assets/news/nournet.webp",
+    "4": "/assets/news/psu.webp",
+    "5": "/assets/news/forum.webp"
+  },
+  "newsAlt": {
+    "1": "IIH AI readiness graphic showing a hiker overlooking mountains.",
+    "2": "Photo collage from the IIH and QUAY Acceleration collaboration announcement.",
+    "3": "IIH and NourNet representatives shake hands in front of the NourNet sign.",
+    "4": "Professor Mohammad Sharaf meets the president of Prince Sultan University.",
+    "5": "IIH photo collage from the World Investment Forum 2026 in Doha."
+  },
+  "newsDate": {
+    "1": "November 25, 2026",
+    "2": "November 22, 2026",
+    "3": "November 17, 2026",
+    "4": "November 1, 2026",
+    "5": "October 30, 2026"
+  }
+}
