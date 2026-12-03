@@ -257,3 +257,7 @@
   .ix-index-stories,.ix-gallery { grid-template-columns:minmax(0,1fr); gap:.8rem; }
   .ix-gallery img { height:200px; }
 }
+
+.ix-index-stories .ix-news-image { margin-bottom: .85rem; }
+.ix-index-stories article > .ix-text-link { display: inline-block; margin-top: .65rem; text-decoration: underline; text-underline-offset: .2em; }
+.ix-news-grid + .ix-cta { margin-top: 2rem; }

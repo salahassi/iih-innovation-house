@@ -32,14 +32,14 @@ def image(src, alt='', css='', eager=False):
     return f'<img src="{e(src)}" alt="{e(alt)}" class="{e(css)}" {loading} decoding="async">'
 
 
-def cta(label, href='/contact/', secondary=False):
+def cta(label, href='/contact/#inquiry', secondary=False):
     if not label:
         return ''
     return f'<a class="ix-cta{" ix-cta-line" if secondary else ""}" href="{e(href)}">{e(label)}</a>'
 
 
 def contact(interest):
-    return '/contact/?interest=' + quote(interest)
+    return '/contact/?interest=' + quote(interest) + '#inquiry'
 
 
 def h2(s):
@@ -91,14 +91,10 @@ def hero(slug, s, assets):
     first = s[0]
     title = first['Headline']
     eyebrow = first.get('Eyebrow', '')
-    if slug == 'sectors-and-proof':
-        eyebrow = 'Sectors & Engagements'
-        if title.startswith('Proof Across '):
-            title = 'AI Engagements Across Sectors'
     if not eyebrow or title.lower() == eyebrow.lower():
         eyebrow = ''
     label = f'<p class="ix-kicker">{e(eyebrow)}</p>' if eyebrow else ''
-    href = {'partners':contact('Partnership'), 'platforms':'#platform-options', 'iih-in-the-news':LINKEDIN}.get(slug, '/contact/')
+    href = {'partners':contact('Partnership'), 'platforms':'#platform-options', 'iih-in-the-news':LINKEDIN}.get(slug, '/contact/#inquiry')
     visual = ''
     visual_class = 'ix-sculpture'
     if slug in ART:
@@ -122,7 +118,7 @@ def hero(slug, s, assets):
       <div class="ix-hero-visual {visual_class}">{visual}</div></div></section>'''
 
 
-def close(s, href='/contact/'):
+def close(s, href='/contact/#inquiry'):
     primary = s.get('Primary Call To Action', s.get('Call To Action'))
     secondary = s.get('Secondary Call To Action')
     if not primary and not secondary:
@@ -190,10 +186,14 @@ def platforms(s, assets):
         profile = f'<div class="ix-product-copy">{mark}<h2>{e(title)}</h2>{body(item)}<p>{e(detail)}</p>{cta(item.get("Call To Action"), contact(key))}</div>'
         if key == 'Orbit HR':
             frames=[]
-            for name in ['Orbit HR Platform','Orbit HR Hiring Flow']:
+            previews = [
+                ('Orbit HR Platform', 'Candidate screening with résumé evidence and AI interview results'),
+                ('Orbit HR Hiring Flow', 'Recruiter dashboard with open jobs, the hiring pipeline, and employee records'),
+            ]
+            for name, description in previews:
                 url=asset(product_assets,name)
                 if url:
-                    frames.append(f'<a href="{e(url)}" aria-label="Open {e(name)} preview">{image(url,name)}</a>')
+                    frames.append(f'<a href="{e(url)}" aria-label="Open screenshot: {e(description)}">{image(url,description)}</a>')
             visual = '<div class="ix-screens">'+''.join(frames)+'</div>'
             detail_block=steps(lines(item.get('Flow Steps')),'ix-product-steps')
         else:
@@ -245,7 +245,7 @@ def proofs(s, assets):
         gallery=wall(names[:12],assets.get('clients'))
         if len(names)>12:
             gallery+=f'<details class="ix-disclosure"><summary>View All Organizations</summary>{wall(names[12:],assets.get("clients"))}</details>'
-        blocks.append(section(h2(client_part)+f'<p class="ix-lead">{e(client_part.get("Sector Line"))}</p>'+gallery,'ix-wash'))
+        blocks.insert(0, section(h2(client_part)+f'<p class="ix-lead">{e(client_part.get("Sector Line"))}</p>'+gallery,'ix-wash'))
     return ''.join(blocks)+close(s[-1])
 
 
@@ -315,10 +315,12 @@ def news(s, assets):
         if not url: continue
         pic=assets.get('news',{}).get(idx)
         alt=assets.get('newsAlt',{}).get(idx,'')
-        date=assets.get('newsDate',{}).get(idx)
-        original_posts[int(idx)]=(title,url,pic,alt)
-        date_html=f'<span class="ix-sub">{e(date)}</span>' if date else ''
-        posts.append(f'<article class="ix-news-item"><a class="ix-news-image" href="{e(url)}" aria-label="{e(title)}">{image(pic,alt)}</a><div>{date_html}<h3><a href="{e(url)}">{e(title)}</a></h3><p>{e(desc)}</p><a class="ix-text-link" href="{e(url)}">Read On LinkedIn</a></div></article>')
+        month=feed.get(k+' Publication Month')
+        author=feed.get(k+' Source')
+        attribution=' · '.join(filter(None,[f'{author} on LinkedIn' if author else '',f'Published {month}' if month else '']))
+        credit=f'<p class="ix-sub">{e(attribution)}</p>' if attribution else ''
+        original_posts[int(idx)]=(title,url,pic,alt,credit)
+        posts.append(f'<article class="ix-news-item"><a class="ix-news-image" href="{e(url)}" aria-label="{e(title)}">{image(pic,alt)}</a><div>{credit}<h3><a href="{e(url)}">{e(title)}</a></h3><p>{e(desc)}</p><a class="ix-text-link" href="{e(url)}">Read On LinkedIn</a></div></article>')
     story_index=[]
     for part in s[1:-1]:
         if part is feed: continue
@@ -330,17 +332,31 @@ def news(s, assets):
                 original = original_posts.get(post_ids[group_index])
                 if not original: continue
                 title, detail, _ = postparts(raw)
-                link = e(original[1])
-                items.append(f'<article><h3><a href="{link}">{e(title)}</a></h3><p>{e(detail)}</p></article>')
+                _,url,pic,alt,credit=original
+                link=e(url)
+                photo=''
+                organizer=''
+                if key.startswith('Event'):
+                    photo=f'<a class="ix-news-image" href="{link}" aria-label="{e(title)}">{image(pic,alt)}</a>' if pic else ''
+                    date=part.get(key+' Date')
+                    location=part.get(key+' Location')
+                    event_info=' · '.join(filter(None,[date,location]))
+                    if event_info:
+                        credit=f'<p class="ix-sub">{e(event_info)}</p>'
+                    organizer_url=part.get(key+' Organizer Link')
+                    if organizer_url:
+                        organizer=f' · <a class="ix-text-link" href="{e(organizer_url)}">Official Event</a>'
+                items.append(f'<article>{photo}{credit}<h3><a href="{link}">{e(title)}</a></h3><p>{e(detail)}</p><a class="ix-text-link" href="{link}">Read On LinkedIn</a>{organizer}</article>')
         if part.get('Media Availability'):
-            images = (f'<a href="{e(url)}">{image(src,alt)}<span>{e(title)}</span></a>' for title,url,src,alt in original_posts.values() if src)
+            images = (f'<a href="{e(url)}">{image(src,alt)}<span>{e(title)}</span></a>' for title,url,src,alt,_ in original_posts.values() if src)
             contents = '<div class="ix-gallery">' + ''.join(images) + '</div>'
         elif items:
             contents = '<div class="ix-index-stories">' + ''.join(items) + '</div>'
         else:
             continue
         story_index.append(f'<details class="ix-disclosure ix-news-disclosure"><summary>{e(part["Headline"])}</summary>{body(part)}{contents}</details>')
-    return (section(h2(feed)+body(feed)+'<div class="ix-news-grid">'+''.join(posts)+'</div>')
+    feed_link=cta(feed.get('Call To Action'),LINKEDIN,secondary=True)
+    return (section(h2(feed)+body(feed)+'<div class="ix-news-grid">'+''.join(posts)+'</div>'+feed_link)
             +section(''.join(story_index),'ix-wash ix-story-index')+close(s[-1],LINKEDIN))
 
 

@@ -59,8 +59,8 @@ if (form) {
         return;
       }
     }
-    const subject = interest === 'Partnership' ? 'IIH Partner Conversation' : 'IIH Project Inquiry' + (interest ? ' — ' + interest : '');
-    const message = [subject, ...values.map(([title,key]) => title + '\n' + String(fields.get(key)).trim())].join('\n\n');
+    const subject = interest === 'Partnership' ? 'IIH Partner Conversation' : 'IIH Qualification Call Request' + (interest ? ' — ' + interest : '');
+    const message = [subject, 'I would like to arrange a qualification call with IIH.', ...values.map(([title,key]) => title + '\n' + String(fields.get(key)).trim())].join('\n\n');
     preview.textContent = message;
     document.getElementById('copy-result').textContent = '';
     document.getElementById('send-email').href = 'mailto:mohammad.kaddoura@iih.ai?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(message);

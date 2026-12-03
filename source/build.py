@@ -13,10 +13,10 @@ assets=json.loads((ROOT/'source/assets.json').read_text())
 pages=data['pages']
 footer=data['footer']
 email=footer['Email']
-nav=[('Home','/'),('AI Transformation','/ai-transformation/'),('Services','/services/'),('Platforms','/platforms/'),('Our Work','/sectors-and-proof/'),('Partners','/partners/'),('About','/about/'),('News','/iih-in-the-news/'),('Contact','/contact/')]
+nav=[('Home','/'),('AI Transformation','/ai-transformation/'),('Services','/services/'),('Platforms','/platforms/'),('Sectors And Proof','/sectors-and-proof/'),('Partners','/partners/'),('About','/about/'),('IIH In The News','/iih-in-the-news/'),('Contact','/contact/')]
 EMAIL='mailto:'+email
 LINKEDIN='https://www.linkedin.com/company/iih-ai/'
-qual='Discuss Your Project'
+qual=data['header']['Primary Call To Action']
 def link(name,url,css='',extra=''):
     return f'<a href="{e(url, quote=True)}" class="{css}" {extra}>{e(name)}</a>'
 def button(name,url,alt=False):
@@ -46,15 +46,17 @@ def eyebrow(t):
 def closing(s):
     return f'''<section class="home-close"><div class="wrap close-layout"><div><h2>{e(s['Headline'])}</h2><p>{e(s['Body Copy'])}</p></div>{button(qual,'/contact/#inquiry')}</div></section>'''
 def home():
+    overview, entry, offerings, proof, reasons, end = pages['home']
     explorer = (ROOT/'source/partials/hero-explorer.html').read_text()
-    overview = pages['home'][0]
+    title, separator, outcome = overview['Headline'].partition(' — ')
     hero = f'''<section class="mission-hero" aria-labelledby="hero-title">
       <div class="wrap hero-deck">
         <div class="hero-editorial">
-          {eyebrow('Enterprise AI Transformation')}
-          <h1 id="hero-title">From Strategy<br><span>to Applied AI.</span></h1>
+          {eyebrow(overview['Eyebrow'])}
+          <h1 id="hero-title">{e(title)}{f'<span>{e(separator)}{e(outcome)}</span>' if outcome else ''}</h1>
           <p class="hero-summary">{e(overview['Body Copy'])}</p>
-          <div class="hero-actions">{button(qual,'/contact/#inquiry')}{button('Explore Services','#capabilities',True)}</div>
+          <p class="home-audience">{e(overview['Audience Line'])}</p>
+          <div class="hero-actions">{button(qual,'/contact/#inquiry')}{button(overview['Secondary Call To Action'],'/ai-transformation/',True)}</div>
         </div>
         <div class="hero-model">{explorer}</div>
       </div>
@@ -63,37 +65,53 @@ def home():
     marks = ''.join(f'<img loading="lazy" width="125" height="38" src="{assets["partners"][name]}" alt="{e(name)}">' for name in partner_names)
     network = f'''<section class="network-strip" aria-label="Partners and relationships">
       <div class="wrap network-row"><a href="/partners/" class="network-name">Partners &amp;<br> Relationships</a><div class="network-marks">{marks}</div></div></section>'''
-    paths = [
-        ('Strategy & Readiness', 'Set priorities, define decision rights, and build an AI roadmap around the outcomes your team needs.', 'Explore AI Strategy','/services/#strategy','strategy'),
-        ('Engineering & Integration','Build and integrate AI into the systems and workflows your people already use.', 'Explore AI Solutions','/services/#solutions','engineering'),
-        ('Enterprise Platforms','Explore Orbit HR for recruiting and Qiyas AI for operations and performance management.', 'Explore Platforms','/platforms/','platforms')
-    ]
-    cards = ''
-    for name, detail, label, url, art in paths:
-        cards += f'''<a href="{url}" class="path-card"><div class="path-art"><img src="/assets/{art}.webp" width="885" height="585" alt="" loading="lazy"></div>
-          <div class="path-copy"><h3>{e(name)}</h3><p>{e(detail)}</p><span>{e(label)}</span></div></a>'''
+
+    entry_links = ['/services/#strategy', '/services/#solutions', '/services/#solutions', '/platforms/']
+    routes = ''
+    for i, url in enumerate(entry_links, 1):
+        routes += f'''<a class="home-route" href="{url}">
+          <h3>{e(entry[f'Card {i} Title'])}</h3><p>{e(entry[f'Card {i} Copy'])}</p>
+          <span>{e(entry[f'Card {i} Link'])}</span></a>'''
+    start = f'''<section class="home-start" aria-labelledby="start-heading"><div class="wrap">
+      <div class="section-head"><div><h2 id="start-heading">{e(entry['Headline'])}</h2><p class="home-section-summary">{e(entry['Intro Copy'])}</p></div></div>
+      <div class="home-routes">{routes}</div></div></section>'''
+
+    services_cards = ''
+    for i, (anchor, art) in enumerate([('strategy', 'strategy'), ('solutions', 'engineering'), ('products', 'platforms')], 1):
+        services_cards += f'''<a class="path-card" href="/services/#{anchor}">
+          <div class="path-art"><img src="/assets/{art}.webp" width="885" height="585" alt="" loading="lazy"></div>
+          <div class="path-copy"><h3>{e(offerings[f'Card {i} Title'])}</h3><p>{e(offerings[f'Card {i} Copy'])}</p></div></a>'''
     services = f'''<section id="capabilities" class="capabilities"><div class="wrap">
-      <div class="section-head"><div>{eyebrow('Capabilities')}<h2>Choose Your Starting Point</h2></div><a class="quiet-link" href="/services/">View All Services</a></div>
-      <div class="path-grid">{cards}</div></div></section>'''
-    case_data=[
-        ('AI Portfolio Design',pages['home'][3]['Proof Item 1'],'Ministry Of Municipalities And Housing'),
-        ('AI Strategy & Readiness',pages['home'][3]['Proof Item 2'],'Ministry Of Culture'),
-        ('Technical Training',pages['sectors-and-proof'][7]['Proof Item 1'],'DigiSkills')
+      <div class="section-head"><h2>{e(offerings['Headline'])}</h2>{link(offerings['Call To Action'],'/services/','quiet-link')}</div>
+      <div class="path-grid">{services_cards}</div></div></section>'''
+
+    case_data = [
+        ('AI Portfolio Design', proof['Proof Item 1'], 'Ministry Of Municipalities And Housing'),
+        ('AI Strategy & Readiness', proof['Proof Item 2'], 'Ministry Of Culture'),
+        ('Technical Training', pages['sectors-and-proof'][7]['Proof Item 1'], 'DigiSkills')
     ]
-    entries=''
+    entries = ''
     for scope, statement, logo in case_data:
         org, _, work = statement.partition(' — ')
-        entries+=f'''<article class="case-row"><div class="case-org"><img src="{assets['clients'][logo]}" alt="" loading="lazy"><div><p>{e(scope)}</p><h3>{e(org)}</h3></div></div><p class="case-work">{e(work)}</p></article>'''
-    cases = f'''<section class="cases"><div class="wrap"><div class="section-head"><div>{eyebrow('Selected Engagements')}<h2>Our Work in Practice</h2></div>{link('Explore Our Work','/sectors-and-proof/','quiet-link')}</div><div class="case-table">{entries}</div></div></section>'''
-    feed=pages['iih-in-the-news'][1]
-    stories=''
+        entries += f'''<article class="case-row"><div class="case-org"><img src="{assets['clients'][logo]}" alt="" loading="lazy"><div><p>{e(scope)}</p><h3>{e(org)}</h3></div></div><p class="case-work">{e(work)}</p></article>'''
+    cases = f'''<section class="cases"><div class="wrap"><div class="section-head"><h2>{e(proof['Headline'])}</h2>{link(proof['Call To Action'],'/sectors-and-proof/','quiet-link')}</div><div class="case-table">{entries}</div></div></section>'''
+
+    pillars = ''.join(f'<li>{e(pillar)}</li>' for pillar in reasons['Pillar List'].splitlines())
+    why = f'''<section class="home-reasons"><div class="wrap">
+      <div class="home-reasons-intro"><div>{eyebrow('Why IIH')}<h2>{e(reasons['Headline'])}</h2></div><p>{e(reasons['Body Copy'])}</p></div>
+      <ul class="home-pillars">{pillars}</ul></div></section>'''
+
+    feed = pages['iih-in-the-news'][1]
+    stories = ''
     for key in ('2','3','4'):
         item = feed['Selected Item '+key]
         headline = item.split(' — ')[0]
         url = item.partition(' Link: ')[2]
-        stories += f'''<a href="{e(url)}" class="news-link"><div class="news-img"><img src="{assets['news'][key]}" alt="{e(assets['newsAlt'][key])}" loading="lazy"></div><div><p class="news-date">{e(assets['newsDate'][key])}</p><h3>{e(headline)}</h3></div></a>'''
-    news = f'''<section class="news-section"><div class="wrap"><div class="section-head"><div>{eyebrow('From IIH')}<h2>News &amp; Perspectives</h2></div>{link('Visit the Newsroom','/iih-in-the-news/','quiet-link')}</div><div class="news-home-grid">{stories}</div></div></section>'''
-    return hero+network+services+cases+news+closing(pages['home'][-1])
+        month = feed.get(f'Selected Item {key} Publication Month')
+        published = f'<p class="news-date">Published {e(month)}</p>' if month else ''
+        stories += f'''<a href="{e(url)}" class="news-link"><div class="news-img"><img src="{assets['news'][key]}" alt="{e(assets['newsAlt'][key])}" loading="lazy"></div><div>{published}<h3>{e(headline)}</h3></div></a>'''
+    news = f'''<section class="news-section"><div class="wrap"><div class="section-head"><h2>News &amp; Perspectives</h2>{link('Visit the Newsroom','/iih-in-the-news/','quiet-link')}</div><div class="news-home-grid">{stories}</div></div></section>'''
+    return hero + network + start + services + cases + why + news + closing(end)
 
 def contact():
     h,c,off,frm,last=pages['contact']
@@ -101,8 +119,8 @@ def contact():
     cities=''.join(f'<li><b>{e(x.split(" — ")[0])}</b><span>{e(x.split(" — ")[1])}</span></li>' for x in off['Office List'].splitlines())
     return f'''<section class="contact-intro"><img src="/assets/strategy.webp" alt="" class="contact-art"><div class="wrap">{eyebrow(h['Eyebrow'])}<h1>{e(h['Headline'])}</h1><p>{e(h['Body Copy'])}</p></div></section>
     <section class="contact-body" id="inquiry"><div class="wrap contact-split"><div class="contact-aside"><h2>{e(c['Headline'])}</h2><div class="contact-links">{links}</div><h3>{e(off['Headline'])}</h3><ul class="city-list">{cities}</ul><p>{e(c['Footprint'])}</p></div>
-    <section class="form-panel" aria-labelledby="inquiry-title"><h2 id="inquiry-title">{e(frm['Headline'])}</h2><form id="lead-form"><label for="need">Business Need Or Challenge</label><textarea name="need" id="need" rows="3" maxlength="1200" required></textarea><label for="owner">Priority Owner</label><input id="owner" name="owner" maxlength="120" required><div class="form-two"><fieldset><legend>Budget Allocated?</legend><div class="radio-opts"><label><input type="radio" name="budget" value="Yes" required> Yes</label><label><input type="radio" name="budget" value="Not Yet"> Not Yet</label></div></fieldset><div><label for="horizon">Purchasing Horizon</label><select name="horizon" id="horizon" required><option value="">Select A Timeframe</option><option>Within 3 Months</option><option>3–6 Months</option><option>6–12 Months</option><option>More Than 12 Months</option><option>To Be Determined</option></select></div></div><label for="success">How Success Will Be Measured</label><textarea name="success" id="success" rows="2" maxlength="900" required></textarea><p class="form-help">Review your inquiry, then send it to IIH by email or WhatsApp.</p><button type="submit" class="btn btn-primary">{e(frm['Submit Button'])}</button></form></section></div></section>
-    <dialog id="inquiry-dialog" aria-labelledby="inquiry-preview"><div class="dialog-head"><h2 id="inquiry-preview">Review Your Inquiry</h2><button type="button" aria-label="Close inquiry preview" class="dialog-x">{icon('close')}</button></div><p>Choose how to send your request to IIH. The recipient will confirm availability with you.</p><pre id="inquiry-message"></pre><div class="dialog-actions"><a class="btn btn-primary" id="send-email">Send By Email</a><a class="btn btn-secondary" id="send-message" target="_blank" rel="noopener noreferrer">Send By WhatsApp</a><button type="button" class="plain-btn" id="copy-inquiry">Copy Inquiry</button></div><p id="copy-result" role="status"></p></dialog>
+    <section class="form-panel" aria-labelledby="inquiry-title"><h2 id="inquiry-title">{e(frm['Headline'])}</h2><form id="lead-form"><label for="need">Business Need Or Challenge</label><textarea name="need" id="need" rows="3" maxlength="1200" required></textarea><label for="owner">Priority Owner</label><input id="owner" name="owner" maxlength="120" required><div class="form-two"><fieldset><legend>Budget Allocated?</legend><div class="radio-opts"><label><input type="radio" name="budget" value="Yes" required> Yes</label><label><input type="radio" name="budget" value="Not Yet"> Not Yet</label></div></fieldset><div><label for="horizon">Purchasing Horizon</label><select name="horizon" id="horizon" required><option value="">Select A Timeframe</option><option>Within 3 Months</option><option>3–6 Months</option><option>6–12 Months</option><option>More Than 12 Months</option><option>To Be Determined</option></select></div></div><label for="success">How Success Will Be Measured</label><textarea name="success" id="success" rows="2" maxlength="900" required></textarea><p class="form-help">Request a qualification call by email or WhatsApp. Our team will confirm a time with you.</p><button type="submit" class="btn btn-primary">{e(frm['Submit Button'])}</button></form></section></div></section>
+    <dialog id="inquiry-dialog" aria-labelledby="inquiry-preview"><div class="dialog-head"><h2 id="inquiry-preview">Review Your Call Request</h2><button type="button" aria-label="Close inquiry preview" class="dialog-x">{icon('close')}</button></div><p>Send your request to IIH by email or WhatsApp so the team can arrange your call.</p><pre id="inquiry-message"></pre><div class="dialog-actions"><a class="btn btn-primary" id="send-email">Send By Email</a><a class="btn btn-secondary" id="send-message" target="_blank" rel="noopener noreferrer">Send By WhatsApp</a><button type="button" class="plain-btn" id="copy-inquiry">Copy Inquiry</button></div><p id="copy-result" role="status"></p></dialog>
     <section class="home-close contact-close"><div class="wrap"><h2>{e(last['Headline'])}</h2><p>{e(last['Body Copy'])}</p></div></section>'''
 for slug,sections in pages.items():
     clean='/' if slug=='home' else '/'+slug+'/'
